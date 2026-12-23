@@ -28,3 +28,7 @@ button {
   font-weight: bold;
   cursor: pointer;
 }
+/* Changement de couleur du bouton au survol */
+button:hover {
+  background-color: #eab308;
+}
