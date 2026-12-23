@@ -1,0 +1,31 @@
+<!-- Indique au navigateur que le fichier utilise HTML5 -->
+<!doctype html>
+<!-- Racine de la page, rédigée en français -->
+<html lang="fr">
+  <head>
+    <!-- Permet d'afficher correctement les accents -->
+    <meta charset="UTF-8" />
+    <!-- Adapte l'affichage sur téléphone et ordinateur -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Titre affiché dans l'onglet du navigateur -->
+    <title>Hello World - Frameload Learn</title>
+    <!-- Relie la feuille de style CSS (chemin relatif) -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Contenu principal centré -->
+    <main class="carte">
+      <h1>Hello World !</h1>
+      <p>
+        Je m'appelle [Prénom] et j'apprends Git &amp; GitHub avec Frameload
+        Learn.
+      </p>
+      <!-- Bouton interactif déclenché par JavaScript -->
+      <button id="btn-bonjour" type="button">Dire bonjour</button>
+      <!-- Zone vide qui recevra le message au clic -->
+      <p id="message" aria-live="polite"></p>
+    </main>
+    <!-- Relie le script JavaScript (chemin relatif) -->
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+/* Police lisible et centrage complet de la page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #252422;
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+/* Carte centrale avec bordure jaune Frameload */
+.carte {
+  background: #ffffff;
+  border-top: 6px solid #facc15;
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 480px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+/* Bouton jaune Frameload au texte foncé */
+button {
+  background: #facc15;
+  color: #252422;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
