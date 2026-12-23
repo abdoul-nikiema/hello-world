@@ -15,8 +15,8 @@ function obtenirDateDuJour() {
 
 // Exécute cette action à chaque clic sur le bouton
 bouton.addEventListener("click", () => {
-  // // Construit le message avec la date actuelle
-  // const dateDuJour = obtenirDateDuJour();
+  // Construit le message avec la date actuelle
+  const dateDuJour = obtenirDateDuJour();
   // Affiche le texte dans la page (sans fenêtre d'alerte)
   zoneMessage.textContent = `Bonjour ! Nous sommes le ${dateDuJour}.`;
 });
