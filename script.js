@@ -28,3 +28,13 @@ if (btnTheme) {
     document.body.classList.toggle("sombre");
   });
 }
+
+// Compteur de clics sur le bouton "Dire bonjour"
+let nombreClics = 0;
+const zoneCompteur = document.getElementById("compteur");
+if (bouton && zoneCompteur) {
+  bouton.addEventListener("click", () => {
+    nombreClics += 1;
+    zoneCompteur.textContent = `Nombre de clics : ${nombreClics}`;
+  });
+}
