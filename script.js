@@ -20,3 +20,11 @@ bouton.addEventListener("click", () => {
   // Affiche le texte dans la page (sans fenêtre d'alerte)
   zoneMessage.textContent = `Bonjour ! Nous sommes le ${dateDuJour}.`;
 });
+
+// Bouton qui active ou désactive la classe "sombre" sur <body>
+const btnTheme = document.getElementById("btn-theme");
+if (btnTheme) {
+  btnTheme.addEventListener("click", () => {
+    document.body.classList.toggle("sombre");
+  });
+}

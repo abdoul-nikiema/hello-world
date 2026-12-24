@@ -32,3 +32,12 @@ button {
 button:hover {
   background-color: #eab308;
 }
+/* Styles activés lorsque le mode sombre est actif */
+body.sombre {
+  background-color: #18181b;
+  color: #f8fafc;
+}
+body.sombre .carte {
+  background-color: #252422;
+  color: #f8fafc;
+}
