@@ -20,3 +20,13 @@ bouton.addEventListener("click", () => {
   // Affiche le texte dans la page (sans fenêtre d'alerte)
   zoneMessage.textContent = `Bonjour ! Nous sommes le ${dateDuJour}.`;
 });
+
+// Compteur de clics sur le bouton "Dire bonjour"
+let nombreClics = 0;
+const zoneCompteur = document.getElementById("compteur");
+if (bouton && zoneCompteur) {
+  bouton.addEventListener("click", () => {
+    nombreClics += 1;
+    zoneCompteur.textContent = `Nombre de clics : ${nombreClics}`;
+  });
+}
