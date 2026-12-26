@@ -38,3 +38,5 @@ if (bouton && zoneCompteur) {
     zoneCompteur.textContent = `Nombre de clics : ${nombreClics}`;
   });
 }
+
+document.getElementById("annee").textContent = new Date().getFullYear();
