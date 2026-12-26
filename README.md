@@ -13,3 +13,7 @@ Ma première page interactive réalisée dans le parcours Git & GitHub de Framel
 ## Test premier pull
 
 Pour voir la récupération en local
+
+## Pour tester la protection
+
+Modification pour tester la protection de la branche main
